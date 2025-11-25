@@ -12,6 +12,7 @@ export async function POST(request: NextRequest) {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
+                    "Origin": request.nextUrl.origin,
                 },
                 body: JSON.stringify(body),
             },

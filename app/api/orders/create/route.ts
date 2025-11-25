@@ -55,6 +55,7 @@ export async function POST(request: NextRequest) {
                 headers: {
                     "Content-Type": "application/json",
                     "x-api-key": process.env.NEXT_PUBLIC_API_KEY || "",
+                    "Origin": request.nextUrl.origin,
                 },
                 body: JSON.stringify({
                     storeId: orderData.storeId,

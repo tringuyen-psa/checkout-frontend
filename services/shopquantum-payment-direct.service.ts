@@ -58,6 +58,7 @@ class ShopQuantumPaymentDirectService {
                     method: "GET",
                     headers: {
                         "Content-Type": "application/json",
+                        "Origin": typeof window !== 'undefined' ? window.location.origin : '',
                     },
                 }
             );
